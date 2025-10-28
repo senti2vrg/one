@@ -1,0 +1,22 @@
+{
+  "name": "Tiro al Palo",
+  "short_name": "Tiro al Palo",
+  "description": "Portal de fútbol amateur",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ea580c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://imgur.com/19C9xNe",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://imgur.com/19C9xNe",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
